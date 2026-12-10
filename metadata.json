@@ -1,6 +1,0 @@
-{
-  "name": "Acogida Bilbao",
-  "description": "Guía fácil y accesible de acogida para personas recién llegadas a Bilbao con pasos clave, recursos locales, lectura fácil y frases útiles.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
